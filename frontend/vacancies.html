@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Вакансии</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/vacancies.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">HeadHunter App</div>
+  <nav class="nav">
+    <a href="vacancies.html">Вакансии</a>
+    <a href="profile.html">Мои отклики / Профиль</a>
+    <a href="login.html" id="auth-link">Войти</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Вакансии</h1>
+
+  <section class="filters">
+    <input type="text"
+      id="search-input"
+      placeholder="Поиск по названию вакансии">
+    <select id="category-filter">
+      <option value="">Все категории</option>
+      <option value="1">IT</option>
+      <option value="2">Продажи</option>
+      <option value="3">Маркетинг</option>
+    </select>
+
+    <select id="experience-filter">
+      <option value="">Любой опыт</option>
+      <option value="0">Без опыта</option>
+      <option value="1">От 1 года</option>
+      <option value="2">От 2 лет</option>
+      <option value="3">От 3 лет</option>
+      <option value="4">От 4 лет</option>
+      <option value="5">От 5 лет</option>
+    </select>
+
+    <select id="salary-sort">
+      <option value="">Без сортировки</option>
+      <option value="asc">Зарплата по возрастанию</option>
+      <option value="desc">Зарплата по убыванию</option>
+    </select>
+  </section>
+
+  <section id="vacancies-list" class="vacancies-list"></section>
+</main>
+
+<script src="js/vacancies.js"></script>
+</body>
+</html>

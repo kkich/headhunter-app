@@ -1,0 +1,40 @@
+.profile-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#applications-list {
+  display: grid;
+  gap: 18px;
+}
+
+.application-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.application-logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.application-card h3 {
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  .application-card {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,62 @@
+.filters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.vacancies-list {
+  display: grid;
+  gap: 20px;
+}
+
+.vacancy-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.vacancy-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+}
+
+.vacancy-info h2 {
+  margin-top: 0;
+}
+
+.vacancy-meta {
+  color: #555;
+  margin: 8px 0;
+}
+
+.apply-form {
+  margin-top: 15px;
+}
+
+.apply-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.apply-form button {
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+  .vacancy-card {
+    grid-template-columns: 1fr;
+  }
+}

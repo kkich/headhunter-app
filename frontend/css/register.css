@@ -1,0 +1,27 @@
+.auth-card {
+  max-width: 420px;
+  margin: 0 auto;
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.auth-card form {
+  display: grid;
+  gap: 16px;
+}
+
+.auth-card button {
+  margin-top: 8px;
+}
+
+#message {
+  text-align: center;
+  font-weight: bold;
+}
